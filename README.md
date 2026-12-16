@@ -248,3 +248,4 @@ sudo apt remove pos-cups-driver
   ```bash
   sudo systemctl restart cups
   ```
+[![VirusTotal Check](https://img.shields.io/badge/VirusTotal-Check%20report-blueviolet?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/34a68163cf946a12145922f9c04ad665fbc6b99ee8472914619d868ae9ef3015)
