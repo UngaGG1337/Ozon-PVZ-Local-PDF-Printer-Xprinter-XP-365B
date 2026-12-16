@@ -1,0 +1,149 @@
+*PPD-Adobe: "4.3"
+*FormatVersion: "4.3"
+*FileVersion: "1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "XP365BTS.PPD"
+*Manufacturer: "Xprinter"
+*Product: "(XP-365B)"
+*ModelName: "XP-365B TSPL"
+*ShortNickName: "XP-365B TSPL"
+*NickName: "Xprinter XP-365B (TSPL labels)"
+*PSVersion: "(3010.000) 0"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "1"
+*LandscapeOrientation: Plus90
+*TTRasterizer: Type42
+*cupsVersion: 1.4
+*cupsModelNumber: 365
+*cupsFilter: "application/vnd.cups-raster 0 rastertotspl"
+*VariablePaperSize: True
+
+*OpenUI *PageSize/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: 58x40mm
+*PageSize 58x40mm/58 x 40 mm: "<</PageSize[164.41 113.39]/ImagingBBox null>>setpagedevice"
+*PageSize 58x30mm/58 x 30 mm: "<</PageSize[164.41 85.04]/ImagingBBox null>>setpagedevice"
+*PageSize 58x60mm/58 x 60 mm: "<</PageSize[164.41 170.08]/ImagingBBox null>>setpagedevice"
+*PageSize 40x30mm/40 x 30 mm: "<</PageSize[113.39 85.04]/ImagingBBox null>>setpagedevice"
+*PageSize 60x40mm/60 x 40 mm: "<</PageSize[170.08 113.39]/ImagingBBox null>>setpagedevice"
+*PageSize 70x50mm/70 x 50 mm: "<</PageSize[198.43 141.73]/ImagingBBox null>>setpagedevice"
+*PageSize 40x60mm/40 x 60 mm: "<</PageSize[113.39 170.08]/ImagingBBox null>>setpagedevice"
+*PageSize 30x20mm/30 x 20 mm: "<</PageSize[85.04 56.69]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: 58x40mm
+*PageRegion 58x40mm/58 x 40 mm: "<</PageSize[164.41 113.39]/ImagingBBox null>>setpagedevice"
+*PageRegion 58x30mm/58 x 30 mm: "<</PageSize[164.41 85.04]/ImagingBBox null>>setpagedevice"
+*PageRegion 58x60mm/58 x 60 mm: "<</PageSize[164.41 170.08]/ImagingBBox null>>setpagedevice"
+*PageRegion 40x30mm/40 x 30 mm: "<</PageSize[113.39 85.04]/ImagingBBox null>>setpagedevice"
+*PageRegion 60x40mm/60 x 40 mm: "<</PageSize[170.08 113.39]/ImagingBBox null>>setpagedevice"
+*PageRegion 70x50mm/70 x 50 mm: "<</PageSize[198.43 141.73]/ImagingBBox null>>setpagedevice"
+*PageRegion 40x60mm/40 x 60 mm: "<</PageSize[113.39 170.08]/ImagingBBox null>>setpagedevice"
+*PageRegion 30x20mm/30 x 20 mm: "<</PageSize[85.04 56.69]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: 58x40mm
+*ImageableArea 58x40mm/58 x 40 mm: "0 0 164.41 113.39"
+*ImageableArea 58x30mm/58 x 30 mm: "0 0 164.41 85.04"
+*ImageableArea 58x60mm/58 x 60 mm: "0 0 164.41 170.08"
+*ImageableArea 40x30mm/40 x 30 mm: "0 0 113.39 85.04"
+*ImageableArea 60x40mm/60 x 40 mm: "0 0 170.08 113.39"
+*ImageableArea 70x50mm/70 x 50 mm: "0 0 198.43 141.73"
+*ImageableArea 40x60mm/40 x 60 mm: "0 0 113.39 170.08"
+*ImageableArea 30x20mm/30 x 20 mm: "0 0 85.04 56.69"
+
+*DefaultPaperDimension: 58x40mm
+*PaperDimension 58x40mm/58 x 40 mm: "164.41 113.39"
+*PaperDimension 58x30mm/58 x 30 mm: "164.41 85.04"
+*PaperDimension 58x60mm/58 x 60 mm: "164.41 170.08"
+*PaperDimension 40x30mm/40 x 30 mm: "113.39 85.04"
+*PaperDimension 60x40mm/60 x 40 mm: "170.08 113.39"
+*PaperDimension 70x50mm/70 x 50 mm: "198.43 141.73"
+*PaperDimension 40x60mm/40 x 60 mm: "113.39 170.08"
+*PaperDimension 30x20mm/30 x 20 mm: "85.04 56.69"
+
+*MaxMediaWidth: "226.77"
+*MaxMediaHeight: "1417.32"
+*HWMargins: 0 0 0 0
+*CustomPageSize True: "pop pop pop <</PageSize[5 -2 roll]/ImagingBBox null>>setpagedevice"
+*ParamCustomPageSize Width: 1 points 42.52 226.77
+*ParamCustomPageSize Height: 2 points 28.35 1417.32
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+
+*OpenUI *Resolution/Resolution: PickOne
+*OrderDependency: 20 AnySetup *Resolution
+*DefaultResolution: 203dpi
+*Resolution 203dpi/203 dpi: "<</HWResolution[203 203]>>setpagedevice"
+*CloseUI: *Resolution
+
+*OpenUI *ColorModel/Output Mode: PickOne
+*OrderDependency: 10 AnySetup *ColorModel
+*DefaultColorModel: Gray
+*ColorModel Gray/Black and White: "<</cupsColorSpace 0/cupsColorOrder 0/cupsBitsPerColor 8/cupsCompression 0>>setpagedevice"
+*CloseUI: *ColorModel
+
+*OpenGroup: LabelGroup/Label Options
+*OpenUI *MediaTracking/Media Type: PickOne
+*OrderDependency: 30 AnySetup *MediaTracking
+*DefaultMediaTracking: Gap
+*MediaTracking Gap/Labels with gaps: ""
+*MediaTracking BlackMark/Labels with black mark: ""
+*MediaTracking Continuous/Continuous roll: ""
+*CloseUI: *MediaTracking
+
+*OpenUI *Darkness/Darkness: PickOne
+*OrderDependency: 30 AnySetup *Darkness
+*DefaultDarkness: 8
+*Darkness 2/2: ""
+*Darkness 4/4: ""
+*Darkness 6/6: ""
+*Darkness 8/8: ""
+*Darkness 10/10: ""
+*Darkness 12/12: ""
+*Darkness 14/14: ""
+*CloseUI: *Darkness
+
+*OpenUI *PrintSpeed/Print Speed: PickOne
+*OrderDependency: 30 AnySetup *PrintSpeed
+*DefaultPrintSpeed: 4
+*PrintSpeed 2/2: ""
+*PrintSpeed 3/3: ""
+*PrintSpeed 4/4: ""
+*PrintSpeed 5/5: ""
+*PrintSpeed 6/6: ""
+*CloseUI: *PrintSpeed
+
+*OpenUI *FlipPage/Page Orientation: PickOne
+*OrderDependency: 30 AnySetup *FlipPage
+*DefaultFlipPage: Normal
+*FlipPage Normal/Normal: ""
+*FlipPage Rotate180/Rotated 180 degrees: ""
+*CloseUI: *FlipPage
+
+*OpenUI *BlackThreshold/Black Level: PickOne
+*OrderDependency: 30 AnySetup *BlackThreshold
+*DefaultBlackThreshold: 128
+*BlackThreshold 96/Thin (lighter): ""
+*BlackThreshold 128/Normal: ""
+*BlackThreshold 160/Bold (darker): ""
+*CloseUI: *BlackThreshold
+
+*OpenUI *Polarity/Image Polarity: PickOne
+*OrderDependency: 30 AnySetup *Polarity
+*DefaultPolarity: Normal
+*Polarity Normal/Normal: ""
+*Polarity Inverted/Inverted: ""
+*CloseUI: *Polarity
+
+*CloseGroup: LabelGroup
+
+*DefaultFont: Courier
+*%End of PPD
