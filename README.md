@@ -9,6 +9,7 @@
 ![Printer](https://img.shields.io/badge/printer-Xprinter%20XP--365B-orange)
 ![Protocol](https://img.shields.io/badge/protocol-TSPL-red)
 ![Port](https://img.shields.io/badge/local%20port-17819-blueviolet)
+[![VirusTotal Check](https://img.shields.io/badge/VirusTotal-Check%20report-blueviolet?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/34a68163cf946a12145922f9c04ad665fbc6b99ee8472914619d868ae9ef3015)
 
 > [!CAUTION]
 > **Неофициальная сборка.** Репозиторий не связан с Ozon и Xprinter. Приложение `local-pdf-printer` является проприетарным ПО Ozon, пересобранным для Linux (amd64) для личного использования. Использование в коммерческих или публичных целях может нарушать лицензию оригинального ПО — проверяйте условия самостоятельно.
@@ -248,4 +249,4 @@ sudo apt remove pos-cups-driver
   ```bash
   sudo systemctl restart cups
   ```
-[![VirusTotal Check](https://img.shields.io/badge/VirusTotal-Check%20report-blueviolet?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/34a68163cf946a12145922f9c04ad665fbc6b99ee8472914619d868ae9ef3015)
+
